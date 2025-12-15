@@ -10,9 +10,8 @@ const DEFAULT_NAVIGATION = {
   brandName: 'FinTechPro',
   brandTagline: 'Smart Finance Solutions',
   navItems: [
-    { label: 'Home', href: '#hero', icon: 'TrendingUp' },
-    { label: 'Solutions', href: '/solutions', icon: 'Shield' },
-    { label: 'Platform', href: '/platform', icon: 'Zap' },
+    { label: 'Home', href: '/', icon: 'TrendingUp' },
+    { label: 'Pricing', href: '/pricing', icon: 'Shield' },
   ],
   ctaText: 'Get Started',
   ctaHref: '/signup',
